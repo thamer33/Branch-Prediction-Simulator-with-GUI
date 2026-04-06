@@ -1,0 +1,5 @@
+Processed branches: 20
+
+GShare       correct=12 incorrect=8 accuracy=60.00%
+Perceptron   correct=17 incorrect=3 accuracy=85.00%
+BiasFree     correct=16 incorrect=4 accuracy=80.00%
